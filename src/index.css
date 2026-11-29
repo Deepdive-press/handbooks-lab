@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+  line-height: 1.85;
+}
+
+.card-quote {
+  @apply font-serif text-[17px] leading-relaxed;
+}
+
+.chip {
+  @apply inline-block rounded-full border border-gray-300 bg-white px-3 py-1 text-xs text-gray-600 hover:border-brand hover:text-brand cursor-pointer transition-colors;
+}
+
+.chip.active {
+  @apply border-brand bg-brand text-white;
+}
+
+::selection {
+  background: #5a67c2;
+  color: #fff;
+}
