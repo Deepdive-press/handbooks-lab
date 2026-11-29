@@ -1,0 +1,315 @@
+{
+  "book": "longevity",
+  "entities": [
+    {
+      "id": "c:longevity:who",
+      "type": "company",
+      "label": "世界卫生组织",
+      "summary": "联合国卫生机构，手册多章引用其身体活动、烟草与空气污染等事实清单及指南口径。",
+      "chapters": [8, 11, 12, 13, 14]
+    },
+    {
+      "id": "c:longevity:who-physical-activity-guidelines",
+      "type": "policy",
+      "label": "WHO身体活动指南",
+      "summary": "WHO 2020指南：成人每周150–300分钟中等强度有氧＋每周≥2天力量训练。",
+      "chapters": [8, 11, 12, 14]
+    },
+    {
+      "id": "c:longevity:strength-training",
+      "type": "concept",
+      "label": "力量训练",
+      "summary": "每周≥2天抗阻训练；荟萃口径30–60分钟/周全因死亡风险更低10–17%，与有氧组合收益最大。",
+      "chapters": [8, 10, 11, 12, 14]
+    },
+    {
+      "id": "c:longevity:talk-test",
+      "type": "concept",
+      "label": "谈话测试",
+      "summary": "能完整说话但没法唱歌≈中等强度；最廉价可靠的运动强度自测工具。",
+      "chapters": [8, 11]
+    },
+    {
+      "id": "c:longevity:exercise-adherence",
+      "type": "concept",
+      "label": "运动依从性",
+      "summary": "运动收益按周结算，依从性比强度重要；靠固定时段、习惯叠加等行为设计落地。",
+      "chapters": [8]
+    },
+    {
+      "id": "c:longevity:mediterranean-diet",
+      "type": "concept",
+      "label": "地中海饮食",
+      "summary": "PREDIMED重发版RCT：心血管事件相对风险约降30%，效应主要由卒中减少驱动。",
+      "chapters": [9]
+    },
+    {
+      "id": "c:longevity:calorie-balance",
+      "type": "concept",
+      "label": "热量平衡",
+      "summary": "体重走向主要由能量摄入与消耗的平衡决定，是各饮食方案共同的物理底盘。",
+      "chapters": [9, 12]
+    },
+    {
+      "id": "c:longevity:protein-intake",
+      "type": "concept",
+      "label": "蛋白质摄入",
+      "summary": "防缺乏底线0.8g/kg；中老年与肌健康建议至少1.0–1.2g/kg，须与抗阻训练搭配。",
+      "chapters": [9, 10, 12]
+    },
+    {
+      "id": "c:longevity:detox-myth",
+      "type": "concept",
+      "label": "超级食物与排毒误区",
+      "summary": "「超级食物」非科学术语；NCCIH口径：排毒饮食无可信证据，极端限制易反弹。",
+      "chapters": [9, 10]
+    },
+    {
+      "id": "c:longevity:eating-disorders",
+      "type": "concept",
+      "label": "进食障碍",
+      "summary": "NIMH口径：严重、有时致命的疾病；热量记录可能成为诱因，出现信号应尽快就医。",
+      "chapters": [9]
+    },
+    {
+      "id": "c:longevity:china-dietary-guidelines-2022",
+      "type": "policy",
+      "label": "中国居民膳食指南",
+      "summary": "2022版八准则首条「食物多样，合理搭配」；盐≤5克、油25–30克、添加糖≤50克。",
+      "chapters": [9, 13, 14]
+    },
+    {
+      "id": "c:longevity:waist-circumference",
+      "type": "concept",
+      "label": "腰围",
+      "summary": "内脏脂肪廉价代理：男≥90cm、女≥85cm为中心性肥胖，独立于体重的风险标志。",
+      "chapters": [10, 14]
+    },
+    {
+      "id": "c:longevity:monw",
+      "type": "concept",
+      "label": "正常体重代谢不健康",
+      "summary": "MONW/MUNW表型：正常BMI成人约两成代谢不健康，死亡风险为代谢健康者3倍以上。",
+      "chapters": [10]
+    },
+    {
+      "id": "c:longevity:obesity-guideline-2024",
+      "type": "policy",
+      "label": "肥胖症诊疗指南2024",
+      "summary": "国家卫健委2024年版：腰围纳入中心性肥胖诊断，强调腰围是独立于体重的风险标志。",
+      "chapters": [10]
+    },
+    {
+      "id": "c:longevity:glp1-weight-drugs",
+      "type": "concept",
+      "label": "GLP-1减重药",
+      "summary": "司美格鲁肽（诺和盈）、替尔泊肽在华获批减重适应症；处方药须医生处方随访。",
+      "chapters": [10]
+    },
+    {
+      "id": "c:longevity:adaptive-thermogenesis",
+      "type": "concept",
+      "label": "适应产热",
+      "summary": "减重后静息代谢率超额下降的「省电模式」，为体重反弹创造条件但非宿命。",
+      "chapters": [10]
+    },
+    {
+      "id": "c:longevity:nwcr",
+      "type": "company",
+      "label": "国家体重控制登记处",
+      "summary": "美国NWCR研究登记处：入会需减重≥13.6kg并维持≥1年，追踪成功维持者行为画像。",
+      "chapters": [10]
+    },
+    {
+      "id": "c:longevity:vo2max",
+      "type": "concept",
+      "label": "最大摄氧量VO2max",
+      "summary": "心肺适能金标准；最低活动组全因死亡风险约为精英组5倍，可训练且未见获益上限。",
+      "chapters": [11]
+    },
+    {
+      "id": "c:longevity:zone2-training",
+      "type": "concept",
+      "label": "Zone 2训练",
+      "summary": "低于第一乳酸阈值、约最大心率60–70%的「能聊天」强度，填充中等有氧的性价比之选。",
+      "chapters": [11]
+    },
+    {
+      "id": "c:longevity:couch-to-5k",
+      "type": "tool",
+      "label": "Couch to 5K",
+      "summary": "英国NHS官方9周跑走交替免费新手计划，本书第11章八周渐进模板的蓝本。",
+      "chapters": [11]
+    },
+    {
+      "id": "c:longevity:overtraining",
+      "type": "concept",
+      "label": "过度训练",
+      "summary": "定义性特征是表现不升反降；命中多条应减量休息数天至数周，而非硬扛。",
+      "chapters": [11]
+    },
+    {
+      "id": "c:longevity:grip-strength",
+      "type": "concept",
+      "label": "握力",
+      "summary": "PURE研究：握力每降5kg全因死亡风险升16%，预测心血管死亡能力强于收缩压。",
+      "chapters": [10, 12]
+    },
+    {
+      "id": "c:longevity:progressive-overload",
+      "type": "concept",
+      "label": "渐进超负荷",
+      "summary": "给身体略高于习惯的刺激，适应后微加码；ACSM立场声明的唯一主线。",
+      "chapters": [12]
+    },
+    {
+      "id": "c:longevity:sarcopenia",
+      "type": "concept",
+      "label": "肌少症",
+      "summary": "增龄性肌量减少＋肌力功能下降综合征；抗阻训练＋足量蛋白质是唯一有证据处方。",
+      "chapters": [12]
+    },
+    {
+      "id": "c:longevity:awgs-2019",
+      "type": "policy",
+      "label": "AWGS 2019共识",
+      "summary": "亚洲肌少症工作组共识：以小腿围、握力、步速等界值做社区可及初筛。",
+      "chapters": [12]
+    },
+    {
+      "id": "c:longevity:tobacco",
+      "type": "concept",
+      "label": "烟草",
+      "summary": "WHO：每年超700万人死于烟草（含超160万二手烟暴露者），不存在安全暴露水平。",
+      "chapters": [13]
+    },
+    {
+      "id": "c:longevity:alcohol-harm",
+      "type": "concept",
+      "label": "酒精危害",
+      "summary": "WHO欧洲：不存在安全饮酒量，酒精为1类致癌物；中国口径上限每日15克。",
+      "chapters": [13]
+    },
+    {
+      "id": "c:longevity:betel-nut",
+      "type": "concept",
+      "label": "槟榔",
+      "summary": "IARC第85卷：槟榔果本身即1类致癌物并致口腔黏膜下纤维化；中国已不按食品管理。",
+      "chapters": [13]
+    },
+    {
+      "id": "c:longevity:china-quit-platform",
+      "type": "tool",
+      "label": "中国戒烟平台",
+      "summary": "中国疾控中心与WHO驻华代表处联合制作的微信小程序，收录热线与戒烟门诊。",
+      "chapters": [13]
+    },
+    {
+      "id": "c:longevity:90day-body-plan",
+      "type": "concept",
+      "label": "90天组合计划",
+      "summary": "四阶段90天计划：固定起床与步行→有氧减盐→力量凑150分钟→巩固复查。",
+      "chapters": [14]
+    },
+    {
+      "id": "c:longevity:one-variable-rule",
+      "type": "concept",
+      "label": "单变量原则",
+      "summary": "同一时间只新增一个最小可行变量，让任何变化都可归因。",
+      "chapters": [14]
+    },
+    {
+      "id": "c:longevity:habit-formation",
+      "type": "concept",
+      "label": "习惯形成",
+      "summary": "新行为自动化中位约66天（个体18–254天），先保证发生再谈强度。",
+      "chapters": [14]
+    },
+    {
+      "id": "c:longevity:sleep-duration",
+      "type": "concept",
+      "label": "睡眠7小时",
+      "summary": "AASM/SRS共识：成人应经常性每晚睡够7小时以上，不足与慢病及死亡风险升高相关。",
+      "chapters": [14]
+    }
+  ],
+  "links": [
+    { "source": "ch:longevity:8", "target": "c:longevity:who", "relation": "mentions" },
+    { "source": "ch:longevity:8", "target": "c:longevity:who-physical-activity-guidelines", "relation": "mentions" },
+    { "source": "ch:longevity:8", "target": "c:longevity:strength-training", "relation": "mentions" },
+    { "source": "ch:longevity:8", "target": "c:longevity:talk-test", "relation": "mentions" },
+    { "source": "ch:longevity:8", "target": "c:longevity:exercise-adherence", "relation": "mentions" },
+
+    { "source": "ch:longevity:9", "target": "c:longevity:mediterranean-diet", "relation": "mentions" },
+    { "source": "ch:longevity:9", "target": "c:longevity:calorie-balance", "relation": "mentions" },
+    { "source": "ch:longevity:9", "target": "c:longevity:protein-intake", "relation": "mentions" },
+    { "source": "ch:longevity:9", "target": "c:longevity:detox-myth", "relation": "mentions" },
+    { "source": "ch:longevity:9", "target": "c:longevity:eating-disorders", "relation": "mentions" },
+    { "source": "ch:longevity:9", "target": "c:longevity:china-dietary-guidelines-2022", "relation": "mentions" },
+
+    { "source": "ch:longevity:10", "target": "c:longevity:waist-circumference", "relation": "mentions" },
+    { "source": "ch:longevity:10", "target": "c:longevity:monw", "relation": "mentions" },
+    { "source": "ch:longevity:10", "target": "c:longevity:obesity-guideline-2024", "relation": "mentions" },
+    { "source": "ch:longevity:10", "target": "c:longevity:glp1-weight-drugs", "relation": "mentions" },
+    { "source": "ch:longevity:10", "target": "c:longevity:adaptive-thermogenesis", "relation": "mentions" },
+    { "source": "ch:longevity:10", "target": "c:longevity:nwcr", "relation": "mentions" },
+    { "source": "ch:longevity:10", "target": "c:longevity:grip-strength", "relation": "mentions" },
+    { "source": "ch:longevity:10", "target": "c:longevity:strength-training", "relation": "mentions" },
+    { "source": "ch:longevity:10", "target": "c:longevity:protein-intake", "relation": "mentions" },
+    { "source": "ch:longevity:10", "target": "c:longevity:detox-myth", "relation": "mentions" },
+
+    { "source": "ch:longevity:11", "target": "c:longevity:vo2max", "relation": "mentions" },
+    { "source": "ch:longevity:11", "target": "c:longevity:zone2-training", "relation": "mentions" },
+    { "source": "ch:longevity:11", "target": "c:longevity:talk-test", "relation": "mentions" },
+    { "source": "ch:longevity:11", "target": "c:longevity:couch-to-5k", "relation": "mentions" },
+    { "source": "ch:longevity:11", "target": "c:longevity:overtraining", "relation": "mentions" },
+    { "source": "ch:longevity:11", "target": "c:longevity:who-physical-activity-guidelines", "relation": "mentions" },
+    { "source": "ch:longevity:11", "target": "c:longevity:who", "relation": "mentions" },
+
+    { "source": "ch:longevity:12", "target": "c:longevity:strength-training", "relation": "mentions" },
+    { "source": "ch:longevity:12", "target": "c:longevity:grip-strength", "relation": "mentions" },
+    { "source": "ch:longevity:12", "target": "c:longevity:progressive-overload", "relation": "mentions" },
+    { "source": "ch:longevity:12", "target": "c:longevity:protein-intake", "relation": "mentions" },
+    { "source": "ch:longevity:12", "target": "c:longevity:sarcopenia", "relation": "mentions" },
+    { "source": "ch:longevity:12", "target": "c:longevity:awgs-2019", "relation": "mentions" },
+    { "source": "ch:longevity:12", "target": "c:longevity:who-physical-activity-guidelines", "relation": "mentions" },
+    { "source": "ch:longevity:12", "target": "c:longevity:who", "relation": "mentions" },
+    { "source": "ch:longevity:12", "target": "c:longevity:calorie-balance", "relation": "mentions" },
+
+    { "source": "ch:longevity:13", "target": "c:longevity:tobacco", "relation": "mentions" },
+    { "source": "ch:longevity:13", "target": "c:longevity:alcohol-harm", "relation": "mentions" },
+    { "source": "ch:longevity:13", "target": "c:longevity:betel-nut", "relation": "mentions" },
+    { "source": "ch:longevity:13", "target": "c:longevity:china-quit-platform", "relation": "mentions" },
+    { "source": "ch:longevity:13", "target": "c:longevity:who", "relation": "mentions" },
+
+    { "source": "ch:longevity:14", "target": "c:longevity:90day-body-plan", "relation": "mentions" },
+    { "source": "ch:longevity:14", "target": "c:longevity:one-variable-rule", "relation": "mentions" },
+    { "source": "ch:longevity:14", "target": "c:longevity:habit-formation", "relation": "mentions" },
+    { "source": "ch:longevity:14", "target": "c:longevity:sleep-duration", "relation": "mentions" },
+    { "source": "ch:longevity:14", "target": "c:longevity:who-physical-activity-guidelines", "relation": "mentions" },
+    { "source": "ch:longevity:14", "target": "c:longevity:china-dietary-guidelines-2022", "relation": "mentions" },
+    { "source": "ch:longevity:14", "target": "c:longevity:who", "relation": "mentions" },
+    { "source": "ch:longevity:14", "target": "c:longevity:waist-circumference", "relation": "mentions" },
+    { "source": "ch:longevity:14", "target": "c:longevity:strength-training", "relation": "mentions" },
+
+    { "source": "c:longevity:mediterranean-diet", "target": "c:longevity:calorie-balance", "relation": "depends" },
+    { "source": "c:longevity:zone2-training", "target": "c:longevity:who-physical-activity-guidelines", "relation": "depends" },
+    { "source": "c:longevity:zone2-training", "target": "c:longevity:talk-test", "relation": "depends" },
+    { "source": "c:longevity:couch-to-5k", "target": "c:longevity:talk-test", "relation": "depends" },
+    { "source": "c:longevity:90day-body-plan", "target": "c:longevity:one-variable-rule", "relation": "depends" },
+    { "source": "c:longevity:90day-body-plan", "target": "c:longevity:who-physical-activity-guidelines", "relation": "depends" },
+    { "source": "c:longevity:90day-body-plan", "target": "c:longevity:china-dietary-guidelines-2022", "relation": "depends" },
+    { "source": "c:longevity:90day-body-plan", "target": "c:longevity:sleep-duration", "relation": "depends" },
+    { "source": "c:longevity:90day-body-plan", "target": "c:longevity:habit-formation", "relation": "depends" },
+    { "source": "c:longevity:strength-training", "target": "c:longevity:progressive-overload", "relation": "depends" },
+    { "source": "c:longevity:protein-intake", "target": "c:longevity:strength-training", "relation": "depends" },
+    { "source": "c:longevity:sarcopenia", "target": "c:longevity:strength-training", "relation": "depends" },
+    { "source": "c:longevity:sarcopenia", "target": "c:longevity:protein-intake", "relation": "depends" },
+    { "source": "c:longevity:sarcopenia", "target": "c:longevity:grip-strength", "relation": "depends" },
+    { "source": "c:longevity:detox-myth", "target": "c:longevity:adaptive-thermogenesis", "relation": "causes" },
+    { "source": "c:longevity:monw", "target": "c:longevity:waist-circumference", "relation": "depends" },
+    { "source": "c:longevity:obesity-guideline-2024", "target": "c:longevity:waist-circumference", "relation": "depends" },
+    { "source": "c:longevity:china-quit-platform", "target": "c:longevity:who", "relation": "depends" },
+    { "source": "c:longevity:china-dietary-guidelines-2022", "target": "c:longevity:detox-myth", "relation": "contrasts" }
+  ]
+}

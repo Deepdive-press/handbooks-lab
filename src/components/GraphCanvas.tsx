@@ -85,7 +85,7 @@ export default function GraphCanvas({
       }
     }
 
-    return () => sim.stop();
+    return () => { sim.stop(); };
   }, [nodes, links, focusId, onSelect]);
 
   return (
