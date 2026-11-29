@@ -1,0 +1,2640 @@
+{
+  "book": {
+    "key": "ai",
+    "dir": "AI手册",
+    "title": "AI 赚钱手册"
+  },
+  "updatedAt": "2026-11-29",
+  "nodes": [
+    {
+      "id": "book:ai",
+      "type": "book",
+      "label": "AI 赚钱手册",
+      "book": "ai",
+      "summary": "AI 赚钱手册（深潜手册）"
+    },
+    {
+      "id": "ch:ai:1",
+      "type": "chapter",
+      "label": "第 1 章 AI 写作与自媒体矩阵批量内容流水线",
+      "book": "ai",
+      "chapter": 1,
+      "part": "CHAPTER 01 · PART 1 · 内容创作与流量"
+    },
+    {
+      "id": "kn:ai:1:1",
+      "type": "knowledge",
+      "label": "流水线怎么跑：五步把 AI 变成你的内容车间",
+      "book": "ai",
+      "chapter": 1,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:1:2",
+      "type": "knowledge",
+      "label": "平台规则对比：谁在给钱，谁在收网",
+      "book": "ai",
+      "chapter": 1,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://zhuanlan.zhihu.com/p/2027051949476909388",
+        "https://support.google.com/youtube/answer/1311392",
+        "https://help.medium.com/hc/en-us/articles/22576852947223-Artificial-Intelligence-AI-content-policy"
+      ]
+    },
+    {
+      "id": "kn:ai:1:3",
+      "type": "knowledge",
+      "label": "真实收入：拆穿\"年入 200 万\"，也算得出真数字",
+      "book": "ai",
+      "chapter": 1,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://zhuanlan.zhihu.com/p/2027051949476909388",
+        "https://support.google.com/youtube/answer/1311392",
+        "https://help.medium.com/hc/en-us/articles/22576852947223-Artificial-Intelligence-AI-content-policy"
+      ]
+    },
+    {
+      "id": "kn:ai:1:4",
+      "type": "knowledge",
+      "label": "风险与避坑：这条赛道最常见的四种\"死法\"",
+      "book": "ai",
+      "chapter": 1,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://zhuanlan.zhihu.com/p/2027051949476909388",
+        "https://support.google.com/youtube/answer/1311392",
+        "https://help.medium.com/hc/en-us/articles/22576852947223-Artificial-Intelligence-AI-content-policy"
+      ]
+    },
+    {
+      "id": "ch:ai:2",
+      "type": "chapter",
+      "label": "第 2 章 AI 绘图与设计接单电商图 · 头像 · 海报",
+      "book": "ai",
+      "chapter": 2,
+      "part": "CHAPTER 02 · PART 1 · 内容创作与流量"
+    },
+    {
+      "id": "kn:ai:2:5",
+      "type": "knowledge",
+      "label": "玩法逻辑与上手第一步",
+      "book": "ai",
+      "chapter": 2,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:2:6",
+      "type": "knowledge",
+      "label": "工具订阅成本与商用授权对比",
+      "book": "ai",
+      "chapter": 2,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://docs.midjourney.com/hc/en-us/articles/27870375276557-Using-Images-Videos-Commercially"
+      ]
+    },
+    {
+      "id": "kn:ai:2:7",
+      "type": "knowledge",
+      "label": "四大接单渠道与真实单价",
+      "book": "ai",
+      "chapter": 2,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://docs.midjourney.com/hc/en-us/articles/27870375276557-Using-Images-Videos-Commercially",
+        "https://stability.ai/license",
+        "https://jimeng.jianying.com/",
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
+      ]
+    },
+    {
+      "id": "kn:ai:2:8",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 2,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://docs.midjourney.com/hc/en-us/articles/27870375276557-Using-Images-Videos-Commercially",
+        "https://stability.ai/license",
+        "https://jimeng.jianying.com/",
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
+      ]
+    },
+    {
+      "id": "ch:ai:3",
+      "type": "chapter",
+      "label": "第 3 章 AI 短视频与数字人可灵/Sora/虚拟人直播",
+      "book": "ai",
+      "chapter": 3,
+      "part": "CHAPTER 03 · PART 1 · 内容创作与流量"
+    },
+    {
+      "id": "kn:ai:3:9",
+      "type": "knowledge",
+      "label": "工具地图：先算成本，再谈创作",
+      "book": "ai",
+      "chapter": 3,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:3:10",
+      "type": "knowledge",
+      "label": "AI 短视频起号：涨粉快，分成薄",
+      "book": "ai",
+      "chapter": 3,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "http://www.news.cn/tech/20250217/585feb2c94ad4ab9a1d0805a0f4f6113/c.html",
+        "https://finance.sina.com.cn/tech/roll/2024-06-21/doc-inazpcrx1709938.shtml",
+        "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+      ]
+    },
+    {
+      "id": "kn:ai:3:11",
+      "type": "knowledge",
+      "label": "数字人直播：平台红线上的生意",
+      "book": "ai",
+      "chapter": 3,
+      "difficulty": "★★★★★",
+      "sourceUrls": [
+        "http://www.news.cn/tech/20250217/585feb2c94ad4ab9a1d0805a0f4f6113/c.html",
+        "https://finance.sina.com.cn/tech/roll/2024-06-21/doc-inazpcrx1709938.shtml",
+        "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+        "https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kuaishoukelingaixiangquanqiuyonghuquanmiankaifangneice"
+      ]
+    },
+    {
+      "id": "kn:ai:3:12",
+      "type": "knowledge",
+      "label": "代剪接单：门槛最低的现金流",
+      "book": "ai",
+      "chapter": 3,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "http://www.news.cn/tech/20250217/585feb2c94ad4ab9a1d0805a0f4f6113/c.html",
+        "https://finance.sina.com.cn/tech/roll/2024-06-21/doc-inazpcrx1709938.shtml",
+        "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+        "https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kuaishoukelingaixiangquanqiuyonghuquanmiankaifangneice"
+      ]
+    },
+    {
+      "id": "kn:ai:3:13",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 3,
+      "difficulty": "★",
+      "sourceUrls": [
+        "http://www.news.cn/tech/20250217/585feb2c94ad4ab9a1d0805a0f4f6113/c.html",
+        "https://finance.sina.com.cn/tech/roll/2024-06-21/doc-inazpcrx1709938.shtml",
+        "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+        "https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kuaishoukelingaixiangquanqiuyonghuquanmiankaifangneice"
+      ]
+    },
+    {
+      "id": "ch:ai:4",
+      "type": "chapter",
+      "label": "第 4 章 AI 音乐与音频Suno · 有声书 · 播客",
+      "book": "ai",
+      "chapter": 4,
+      "part": "CHAPTER 04 · PART 1 · 内容创作与流量"
+    },
+    {
+      "id": "kn:ai:4:14",
+      "type": "knowledge",
+      "label": "入门：两套核心工具，第一步怎么走",
+      "book": "ai",
+      "chapter": 4,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:4:15",
+      "type": "knowledge",
+      "label": "AI 音乐变现：批量刷流已死，定制与流量分成还活着",
+      "book": "ai",
+      "chapter": 4,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:4:16",
+      "type": "knowledge",
+      "label": "AI 有声书：供给过剩的红海，版权是第一道门",
+      "book": "ai",
+      "chapter": 4,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://suno.com/pricing",
+        "https://elevenlabs.io/pricing",
+        "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+        "https://newsroom.spotify.com/2025-02-13/spotifys-partner-program-helps-creators-increase-revenue-and-consumption-of-video-podcasts/"
+      ]
+    },
+    {
+      "id": "kn:ai:4:17",
+      "type": "knowledge",
+      "label": "播客：慢生意，AI 当助手不当替身",
+      "book": "ai",
+      "chapter": 4,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://suno.com/pricing",
+        "https://elevenlabs.io/pricing",
+        "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+        "https://newsroom.spotify.com/2025-02-13/spotifys-partner-program-helps-creators-increase-revenue-and-consumption-of-video-podcasts/"
+      ]
+    },
+    {
+      "id": "kn:ai:4:18",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 4,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://suno.com/pricing",
+        "https://elevenlabs.io/pricing",
+        "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+        "https://newsroom.spotify.com/2025-02-13/spotifys-partner-program-helps-creators-increase-revenue-and-consumption-of-video-podcasts/"
+      ]
+    },
+    {
+      "id": "ch:ai:5",
+      "type": "chapter",
+      "label": "第 5 章 AI 翻译、字幕与本地化接单行情与工具链",
+      "book": "ai",
+      "chapter": 5,
+      "part": "CHAPTER 05 · PART 1 · 内容创作与流量"
+    },
+    {
+      "id": "kn:ai:5:19",
+      "type": "knowledge",
+      "label": "行情总览：AI 重写了价目表，但没删掉「人工」那一栏",
+      "book": "ai",
+      "chapter": 5,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:5:20",
+      "type": "knowledge",
+      "label": "接单平台对比：从考试入场到直客议价",
+      "book": "ai",
+      "chapter": 5,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:5:21",
+      "type": "knowledge",
+      "label": "字幕与短剧：单价塌方最快的赛道",
+      "book": "ai",
+      "chapter": 5,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "http://paper.people.com.cn/rmrbhwb/pc/content/202501/24/content_30053711.html",
+        "https://www.stcn.com/article/detail/1524273.html"
+      ]
+    },
+    {
+      "id": "kn:ai:5:22",
+      "type": "knowledge",
+      "label": "游戏本地化：价格相对坚挺，但护城河在收窄",
+      "book": "ai",
+      "chapter": 5,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "http://paper.people.com.cn/rmrbhwb/pc/content/202501/24/content_30053711.html",
+        "https://www.stcn.com/article/detail/1524273.html",
+        "https://mp.weixin.qq.com/s/ErhfIdWNvFkivdEHwoUz9g",
+        "https://f.youdao.com/"
+      ]
+    },
+    {
+      "id": "kn:ai:5:23",
+      "type": "knowledge",
+      "label": "工具链与第一步：从零接到第一单",
+      "book": "ai",
+      "chapter": 5,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "http://paper.people.com.cn/rmrbhwb/pc/content/202501/24/content_30053711.html",
+        "https://www.stcn.com/article/detail/1524273.html",
+        "https://mp.weixin.qq.com/s/ErhfIdWNvFkivdEHwoUz9g",
+        "https://f.youdao.com/"
+      ]
+    },
+    {
+      "id": "kn:ai:5:24",
+      "type": "knowledge",
+      "label": "风险与避坑：低端赛道只跌不涨，别做 AI 的免费燃料",
+      "book": "ai",
+      "chapter": 5,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "http://paper.people.com.cn/rmrbhwb/pc/content/202501/24/content_30053711.html",
+        "https://www.stcn.com/article/detail/1524273.html",
+        "https://mp.weixin.qq.com/s/ErhfIdWNvFkivdEHwoUz9g",
+        "https://f.youdao.com/"
+      ]
+    },
+    {
+      "id": "ch:ai:6",
+      "type": "chapter",
+      "label": "第 6 章 AI 独立开发出海App/插件订阅收入",
+      "book": "ai",
+      "chapter": 6,
+      "part": "CHAPTER 06 · PART 2 · 产品与开发"
+    },
+    {
+      "id": "kn:ai:6:25",
+      "type": "knowledge",
+      "label": "先看清真实收入分布：一门\"赢家通吃\"的生意",
+      "book": "ai",
+      "chapter": 6,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:6:26",
+      "type": "knowledge",
+      "label": "平台怎么选：分成比例与第一步操作",
+      "book": "ai",
+      "chapter": 6,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://developer.apple.com/app-store/small-business-program/"
+      ]
+    },
+    {
+      "id": "kn:ai:6:27",
+      "type": "knowledge",
+      "label": "案例与获客：头部是怎么把流量变成订阅的",
+      "book": "ai",
+      "chapter": 6,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://developer.apple.com/app-store/small-business-program/",
+        "https://www.revenuecat.com/state-of-subscription-apps-2025/",
+        "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+        "https://developer.chrome.com/docs/webstore/register"
+      ]
+    },
+    {
+      "id": "kn:ai:6:28",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 6,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://developer.apple.com/app-store/small-business-program/",
+        "https://www.revenuecat.com/state-of-subscription-apps-2025/",
+        "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+        "https://developer.chrome.com/docs/webstore/register"
+      ]
+    },
+    {
+      "id": "ch:ai:7",
+      "type": "chapter",
+      "label": "第 7 章 AI SaaS 与套壳应用wrapper 的生与死",
+      "book": "ai",
+      "chapter": 7,
+      "part": "CHAPTER 07 · PART 2 · 产品与开发"
+    },
+    {
+      "id": "kn:ai:7:29",
+      "type": "knowledge",
+      "label": "什么是套壳生意：最低门槛的 AI 产品创业",
+      "book": "ai",
+      "chapter": 7,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:7:30",
+      "type": "knowledge",
+      "label": "死亡名单：官方一次发布会，改写一个赛道",
+      "book": "ai",
+      "chapter": 7,
+      "difficulty": "★★★★"
+    },
+    {
+      "id": "kn:ai:7:31",
+      "type": "knowledge",
+      "label": "幸存者的护城河：垂直、数据、工作流",
+      "book": "ai",
+      "chapter": 7,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://platform.openai.com/docs/pricing",
+        "https://api-docs.deepseek.com/quick_start/pricing",
+        "https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/",
+        "https://www.cnbc.com/2025/11/13/cursor-ai-startup-funding-round-valuation.html"
+      ]
+    },
+    {
+      "id": "kn:ai:7:32",
+      "type": "knowledge",
+      "label": "API 成本控制：套壳生意的毛利率生死线",
+      "book": "ai",
+      "chapter": 7,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://platform.openai.com/docs/pricing",
+        "https://api-docs.deepseek.com/quick_start/pricing",
+        "https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/",
+        "https://www.cnbc.com/2025/11/13/cursor-ai-startup-funding-round-valuation.html"
+      ]
+    },
+    {
+      "id": "kn:ai:7:33",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 7,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://platform.openai.com/docs/pricing",
+        "https://api-docs.deepseek.com/quick_start/pricing",
+        "https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/",
+        "https://www.cnbc.com/2025/11/13/cursor-ai-startup-funding-round-valuation.html"
+      ]
+    },
+    {
+      "id": "ch:ai:8",
+      "type": "chapter",
+      "label": "第 8 章 AI Agent 与 MCP 生态Agent 发行与 x402",
+      "book": "ai",
+      "chapter": 8,
+      "part": "CHAPTER 08 · PART 2 · 产品与开发"
+    },
+    {
+      "id": "kn:ai:8:34",
+      "type": "knowledge",
+      "label": "先看懂：MCP 生态里开发者的四条变现路径",
+      "book": "ai",
+      "chapter": 8,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:8:35",
+      "type": "knowledge",
+      "label": "发行与分成：把工具上架到能分钱的平台",
+      "book": "ai",
+      "chapter": 8,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.x402.org",
+        "https://docs.x402.org/getting-started/quickstart-for-sellers",
+        "https://www.anthropic.com/news/model-context-protocol",
+        "https://help.poe.com"
+      ]
+    },
+    {
+      "id": "kn:ai:8:36",
+      "type": "knowledge",
+      "label": "x402：给 Agent 装上钱包，让服务按次收费",
+      "book": "ai",
+      "chapter": 8,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://www.x402.org",
+        "https://docs.x402.org/getting-started/quickstart-for-sellers",
+        "https://www.anthropic.com/news/model-context-protocol",
+        "https://help.poe.com"
+      ]
+    },
+    {
+      "id": "kn:ai:8:37",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 8,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.x402.org",
+        "https://docs.x402.org/getting-started/quickstart-for-sellers",
+        "https://www.anthropic.com/news/model-context-protocol",
+        "https://help.poe.com"
+      ]
+    },
+    {
+      "id": "ch:ai:9",
+      "type": "chapter",
+      "label": "第 9 章 AI 编程工具提效接单Cursor/Claude Code",
+      "book": "ai",
+      "chapter": 9,
+      "part": "CHAPTER 09 · PART 2 · 产品与开发"
+    },
+    {
+      "id": "kn:ai:9:38",
+      "type": "knowledge",
+      "label": "红利核实过：需求在涨，速度在翻倍",
+      "book": "ai",
+      "chapter": 9,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:9:39",
+      "type": "knowledge",
+      "label": "工具怎么选：三款主流订阅对比",
+      "book": "ai",
+      "chapter": 9,
+      "difficulty": "★"
+    },
+    {
+      "id": "kn:ai:9:40",
+      "type": "knowledge",
+      "label": "从零到第一单：五步操作",
+      "book": "ai",
+      "chapter": 9,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "https://investors.upwork.com/news-releases/news-release-details/upwork-announces-forthcoming-lisbon-office-scale-ai-innovation",
+        "https://survey.stackoverflow.co/2025/",
+        "https://github.blog/2022-09-07-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/"
+      ]
+    },
+    {
+      "id": "kn:ai:9:41",
+      "type": "knowledge",
+      "label": "定价策略：别用时薪惩罚自己的效率",
+      "book": "ai",
+      "chapter": 9,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "https://investors.upwork.com/news-releases/news-release-details/upwork-announces-forthcoming-lisbon-office-scale-ai-innovation",
+        "https://survey.stackoverflow.co/2025/",
+        "https://github.blog/2022-09-07-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/"
+      ]
+    },
+    {
+      "id": "kn:ai:9:42",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 9,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "https://investors.upwork.com/news-releases/news-release-details/upwork-announces-forthcoming-lisbon-office-scale-ai-innovation",
+        "https://survey.stackoverflow.co/2025/",
+        "https://github.blog/2022-09-07-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/"
+      ]
+    },
+    {
+      "id": "ch:ai:10",
+      "type": "chapter",
+      "label": "第 10 章 工作流自动化服务n8n/Zapier/Coze",
+      "book": "ai",
+      "chapter": 10,
+      "part": "CHAPTER 10 · PART 2 · 产品与开发"
+    },
+    {
+      "id": "kn:ai:10:43",
+      "type": "knowledge",
+      "label": "这是门什么生意：把重复劳动卖两次",
+      "book": "ai",
+      "chapter": 10,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:10:44",
+      "type": "knowledge",
+      "label": "四大平台对比：选对阵地再开工",
+      "book": "ai",
+      "chapter": 10,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:10:45",
+      "type": "knowledge",
+      "label": "报价模式与真实案例：别按小时卖",
+      "book": "ai",
+      "chapter": 10,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://n8n.io/expert-partners/",
+        "https://n8n.io/pricing/"
+      ]
+    },
+    {
+      "id": "kn:ai:10:46",
+      "type": "knowledge",
+      "label": "官方认证与伙伴体系：最便宜的信任背书",
+      "book": "ai",
+      "chapter": 10,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://n8n.io/expert-partners/",
+        "https://n8n.io/pricing/",
+        "https://zapier.com/pricing",
+        "https://zapier.com/l/solution-partner"
+      ]
+    },
+    {
+      "id": "kn:ai:10:47",
+      "type": "knowledge",
+      "label": "获客渠道：垂直行业大于泛 AI",
+      "book": "ai",
+      "chapter": 10,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://n8n.io/expert-partners/",
+        "https://n8n.io/pricing/",
+        "https://zapier.com/pricing",
+        "https://zapier.com/l/solution-partner"
+      ]
+    },
+    {
+      "id": "kn:ai:10:48",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 10,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://n8n.io/expert-partners/",
+        "https://n8n.io/pricing/",
+        "https://zapier.com/pricing",
+        "https://zapier.com/l/solution-partner"
+      ]
+    },
+    {
+      "id": "ch:ai:11",
+      "type": "chapter",
+      "label": "第 11 章 模型微调与私有化部署企业交付行情",
+      "book": "ai",
+      "chapter": 11,
+      "part": "CHAPTER 11 · PART 2 · 产品与开发"
+    },
+    {
+      "id": "kn:ai:11:49",
+      "type": "knowledge",
+      "label": "行情总览：企业为什么愿意掏钱",
+      "book": "ai",
+      "chapter": 11,
+      "difficulty": "★★★★"
+    },
+    {
+      "id": "kn:ai:11:50",
+      "type": "knowledge",
+      "label": "LoRA 微调：技术门槛比两年前低一个量级",
+      "book": "ai",
+      "chapter": 11,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://lambda.ai/pricing",
+        "https://www.damoai.com.cn",
+        "https://www.aisuperior.com"
+      ]
+    },
+    {
+      "id": "kn:ai:11:51",
+      "type": "knowledge",
+      "label": "vLLM 部署与运维：按\"生产化程度\"收费",
+      "book": "ai",
+      "chapter": 11,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://lambda.ai/pricing",
+        "https://www.damoai.com.cn",
+        "https://www.aisuperior.com",
+        "https://www.upwork.com/hire/large-language-model-specialists/"
+      ]
+    },
+    {
+      "id": "kn:ai:11:52",
+      "type": "knowledge",
+      "label": "硬件与 GPU 成本：报价单上的底牌",
+      "book": "ai",
+      "chapter": 11,
+      "difficulty": "★★★★★",
+      "sourceUrls": [
+        "https://lambda.ai/pricing",
+        "https://www.damoai.com.cn",
+        "https://www.aisuperior.com",
+        "https://www.upwork.com/hire/large-language-model-specialists/"
+      ]
+    },
+    {
+      "id": "kn:ai:11:53",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 11,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://lambda.ai/pricing",
+        "https://www.damoai.com.cn",
+        "https://www.aisuperior.com",
+        "https://www.upwork.com/hire/large-language-model-specialists/"
+      ]
+    },
+    {
+      "id": "ch:ai:12",
+      "type": "chapter",
+      "label": "第 12 章 AI 咨询与培训企业讲课与落地顾问",
+      "book": "ai",
+      "chapter": 12,
+      "part": "CHAPTER 12 · PART 3 · 企业服务与专业"
+    },
+    {
+      "id": "kn:ai:12:54",
+      "type": "knowledge",
+      "label": "行情与单价：企业 AI 内训一讲值多少钱",
+      "book": "ai",
+      "chapter": 12,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:12:55",
+      "type": "knowledge",
+      "label": "收费模式与报价方法",
+      "book": "ai",
+      "chapter": 12,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+        "https://qz.com/wall-street-prompt-ai-training-bankers-25000-052626",
+        "https://kersai.com/ai-consulting-rates/",
+        "https://www.bbtnews.com.cn/2025/1008/571757.shtml"
+      ]
+    },
+    {
+      "id": "kn:ai:12:56",
+      "type": "knowledge",
+      "label": "背书构建与获客：第一单从哪来",
+      "book": "ai",
+      "chapter": 12,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+        "https://qz.com/wall-street-prompt-ai-training-bankers-25000-052626",
+        "https://kersai.com/ai-consulting-rates/",
+        "https://www.bbtnews.com.cn/2025/1008/571757.shtml"
+      ]
+    },
+    {
+      "id": "kn:ai:12:57",
+      "type": "knowledge",
+      "label": "饱和度判断：低端红海，高端缺人",
+      "book": "ai",
+      "chapter": 12,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+        "https://qz.com/wall-street-prompt-ai-training-bankers-25000-052626",
+        "https://kersai.com/ai-consulting-rates/",
+        "https://www.bbtnews.com.cn/2025/1008/571757.shtml"
+      ]
+    },
+    {
+      "id": "kn:ai:12:58",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 12,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+        "https://qz.com/wall-street-prompt-ai-training-bankers-25000-052626",
+        "https://kersai.com/ai-consulting-rates/",
+        "https://www.bbtnews.com.cn/2025/1008/571757.shtml"
+      ]
+    },
+    {
+      "id": "ch:ai:13",
+      "type": "chapter",
+      "label": "第 13 章 提示词工程与知识库服务企业 RAG 搭建",
+      "book": "ai",
+      "chapter": 13,
+      "part": "CHAPTER 13 · PART 3 · 企业服务与专业"
+    },
+    {
+      "id": "kn:ai:13:59",
+      "type": "knowledge",
+      "label": "玩法拆解：客户到底在买什么",
+      "book": "ai",
+      "chapter": 13,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:13:60",
+      "type": "knowledge",
+      "label": "平台生态与报价区间",
+      "book": "ai",
+      "chapter": 13,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://fastgpt.io/price",
+        "https://doc.fastgpt.io/zh-CN/guide/version/commercial",
+        "https://dify.ai/pricing",
+        "https://www.volcengine.com/product/coze-pro"
+      ]
+    },
+    {
+      "id": "kn:ai:13:61",
+      "type": "knowledge",
+      "label": "交付、验收与续费：一半收入在验收之后",
+      "book": "ai",
+      "chapter": 13,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://fastgpt.io/price",
+        "https://doc.fastgpt.io/zh-CN/guide/version/commercial",
+        "https://dify.ai/pricing",
+        "https://www.volcengine.com/product/coze-pro"
+      ]
+    },
+    {
+      "id": "kn:ai:13:62",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 13,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://fastgpt.io/price",
+        "https://doc.fastgpt.io/zh-CN/guide/version/commercial",
+        "https://dify.ai/pricing",
+        "https://www.volcengine.com/product/coze-pro"
+      ]
+    },
+    {
+      "id": "ch:ai:14",
+      "type": "chapter",
+      "label": "第 14 章 数据标注与 RLHF 兼职众包平台实测",
+      "book": "ai",
+      "chapter": 14,
+      "part": "CHAPTER 14 · PART 3 · 企业服务与专业"
+    },
+    {
+      "id": "kn:ai:14:63",
+      "type": "knowledge",
+      "label": "这门兼职的本质：教 AI 说\"人话\"",
+      "book": "ai",
+      "chapter": 14,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:14:64",
+      "type": "knowledge",
+      "label": "海外平台实测：Outlier 与 DataAnnotation",
+      "book": "ai",
+      "chapter": 14,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://outlier.ai/faq",
+        "https://outlier.ai/"
+      ]
+    },
+    {
+      "id": "kn:ai:14:65",
+      "type": "knowledge",
+      "label": "国内平台：白菜价，但几乎零门槛",
+      "book": "ai",
+      "chapter": 14,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://outlier.ai/faq",
+        "https://outlier.ai/",
+        "https://www.airtm.com/en/outlier/",
+        "https://test.baidu.com"
+      ]
+    },
+    {
+      "id": "kn:ai:14:66",
+      "type": "knowledge",
+      "label": "语言红利：英语与小语种才是高薪区",
+      "book": "ai",
+      "chapter": 14,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://outlier.ai/faq",
+        "https://outlier.ai/",
+        "https://www.airtm.com/en/outlier/",
+        "https://test.baidu.com"
+      ]
+    },
+    {
+      "id": "kn:ai:14:67",
+      "type": "knowledge",
+      "label": "风险与避坑：封号、欠薪与骗局",
+      "book": "ai",
+      "chapter": 14,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://outlier.ai/faq",
+        "https://outlier.ai/",
+        "https://www.airtm.com/en/outlier/",
+        "https://test.baidu.com"
+      ]
+    },
+    {
+      "id": "ch:ai:15",
+      "type": "chapter",
+      "label": "第 15 章 AI 电商运营选品 · 详情页 · 客服",
+      "book": "ai",
+      "chapter": 15,
+      "part": "CHAPTER 15 · PART 3 · 企业服务与专业"
+    },
+    {
+      "id": "kn:ai:15:68",
+      "type": "knowledge",
+      "label": "为什么是\"卖铲子\"而不是\"挖金子\"",
+      "book": "ai",
+      "chapter": 15,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:15:69",
+      "type": "knowledge",
+      "label": "AI 选品：把调研做成一份能收费的报告",
+      "book": "ai",
+      "chapter": 15,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:15:70",
+      "type": "knowledge",
+      "label": "详情页与主图：AI 出稿，人工精修，缺一不可",
+      "book": "ai",
+      "chapter": 15,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://developer.alibaba.com/docs/doc.htm?treeId=253&articleId=122245&docType=1",
+        "https://www.aboutamazon.com/news/retail/amazon-rufus-ai-assistant-personalized-shopping-features"
+      ]
+    },
+    {
+      "id": "kn:ai:15:71",
+      "type": "knowledge",
+      "label": "AI 客服：从 2400 元到 4 万元的部署生意",
+      "book": "ai",
+      "chapter": 15,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://developer.alibaba.com/docs/doc.htm?treeId=253&articleId=122245&docType=1",
+        "https://www.aboutamazon.com/news/retail/amazon-rufus-ai-assistant-personalized-shopping-features",
+        "https://ppc.land/amazons-rufus-ai-assistant-gains-memory-price-tracking-and-auto-buying/"
+      ]
+    },
+    {
+      "id": "kn:ai:15:72",
+      "type": "knowledge",
+      "label": "平台规则对照表：AI 内容能上，但别裸奔",
+      "book": "ai",
+      "chapter": 15,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://developer.alibaba.com/docs/doc.htm?treeId=253&articleId=122245&docType=1",
+        "https://www.aboutamazon.com/news/retail/amazon-rufus-ai-assistant-personalized-shopping-features",
+        "https://ppc.land/amazons-rufus-ai-assistant-gains-memory-price-tracking-and-auto-buying/"
+      ]
+    },
+    {
+      "id": "kn:ai:15:73",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 15,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://developer.alibaba.com/docs/doc.htm?treeId=253&articleId=122245&docType=1",
+        "https://www.aboutamazon.com/news/retail/amazon-rufus-ai-assistant-personalized-shopping-features",
+        "https://ppc.land/amazons-rufus-ai-assistant-gains-memory-price-tracking-and-auto-buying/"
+      ]
+    },
+    {
+      "id": "ch:ai:16",
+      "type": "chapter",
+      "label": "第 16 章 AI 求职与技能溢价岗位薪资与面试",
+      "book": "ai",
+      "chapter": 16,
+      "part": "CHAPTER 16 · PART 3 · 企业服务与专业"
+    },
+    {
+      "id": "kn:ai:16:74",
+      "type": "knowledge",
+      "label": "薪资地图：AI 岗位到底值多少钱",
+      "book": "ai",
+      "chapter": 16,
+      "difficulty": "★"
+    },
+    {
+      "id": "kn:ai:16:75",
+      "type": "knowledge",
+      "label": "技能溢价：AI 给\"非 AI 岗位\"加多少钱",
+      "book": "ai",
+      "chapter": 16,
+      "difficulty": "★",
+      "sourceUrls": [
+        "https://www.pwc.com/gx/en/news-room/press-releases/2025/ai-linked-to-a-fourfold-increase-in-productivity-growth.html"
+      ]
+    },
+    {
+      "id": "kn:ai:16:76",
+      "type": "knowledge",
+      "label": "从零到 offer：简历、作品集、面试三步走",
+      "book": "ai",
+      "chapter": 16,
+      "difficulty": "★",
+      "sourceUrls": [
+        "https://www.pwc.com/gx/en/news-room/press-releases/2025/ai-linked-to-a-fourfold-increase-in-productivity-growth.html",
+        "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2025/report.pdf",
+        "https://www.linkedin.com/business/talent/blog/learning-and-development/skills-on-the-rise",
+        "https://www.ncss.cn/ncss/jydt/jy/202504/20250403/2293369386.html"
+      ]
+    },
+    {
+      "id": "kn:ai:16:77",
+      "type": "knowledge",
+      "label": "求职渠道怎么选",
+      "book": "ai",
+      "chapter": 16,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.pwc.com/gx/en/news-room/press-releases/2025/ai-linked-to-a-fourfold-increase-in-productivity-growth.html",
+        "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2025/report.pdf",
+        "https://www.linkedin.com/business/talent/blog/learning-and-development/skills-on-the-rise",
+        "https://www.ncss.cn/ncss/jydt/jy/202504/20250403/2293369386.html"
+      ]
+    },
+    {
+      "id": "kn:ai:16:78",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 16,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.pwc.com/gx/en/news-room/press-releases/2025/ai-linked-to-a-fourfold-increase-in-productivity-growth.html",
+        "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2025/report.pdf",
+        "https://www.linkedin.com/business/talent/blog/learning-and-development/skills-on-the-rise",
+        "https://www.ncss.cn/ncss/jydt/jy/202504/20250403/2293369386.html"
+      ]
+    },
+    {
+      "id": "ch:ai:17",
+      "type": "chapter",
+      "label": "第 17 章 AI 课程与训练营做课卖课全流程",
+      "book": "ai",
+      "chapter": 17,
+      "part": "CHAPTER 17 · PART 4 · 知识付费与教育"
+    },
+    {
+      "id": "kn:ai:17:79",
+      "type": "knowledge",
+      "label": "市场与定价：AI 课是怎么卖的",
+      "book": "ai",
+      "chapter": 17,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:17:80",
+      "type": "knowledge",
+      "label": "平台与分成：钱先被谁抽走",
+      "book": "ai",
+      "chapter": 17,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.xiaoe-tech.com/server_price",
+        "https://teach.udemy.com/enabling-investment-subscription-terms-update/",
+        "https://support.udemy.com"
+      ]
+    },
+    {
+      "id": "kn:ai:17:81",
+      "type": "knowledge",
+      "label": "做课全流程：从 0 到第一笔收入",
+      "book": "ai",
+      "chapter": 17,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.xiaoe-tech.com/server_price",
+        "https://teach.udemy.com/enabling-investment-subscription-terms-update/",
+        "https://support.udemy.com",
+        "https://cnews.chinadaily.com.cn/a/202503/28/WS67e5fa70a31008317a2af0b8.html"
+      ]
+    },
+    {
+      "id": "kn:ai:17:82",
+      "type": "knowledge",
+      "label": "风险与避坑：和\"割韭菜\"的边界在哪",
+      "book": "ai",
+      "chapter": 17,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://www.xiaoe-tech.com/server_price",
+        "https://teach.udemy.com/enabling-investment-subscription-terms-update/",
+        "https://support.udemy.com",
+        "https://cnews.chinadaily.com.cn/a/202503/28/WS67e5fa70a31008317a2af0b8.html"
+      ]
+    },
+    {
+      "id": "ch:ai:18",
+      "type": "chapter",
+      "label": "第 18 章 AI 付费社群与私域定价交付与续费",
+      "book": "ai",
+      "chapter": 18,
+      "part": "CHAPTER 18 · PART 4 · 知识付费与教育"
+    },
+    {
+      "id": "kn:ai:18:83",
+      "type": "knowledge",
+      "label": "先选战场：知识星球 / Whop / Discord 的费率账",
+      "book": "ai",
+      "chapter": 18,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:18:84",
+      "type": "knowledge",
+      "label": "定价与交付：把钱装进哪种\"容器\"",
+      "book": "ai",
+      "chapter": 18,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.zsxq.com/fee_publicity.html",
+        "https://www.zsxq.com/apply-refund.html",
+        "https://docs.whop.com/fees",
+        "https://creator-support.discord.com/hc/en-us/articles/10031437307287-Server-Shop-For-Server-Owners-and-Admins"
+      ]
+    },
+    {
+      "id": "kn:ai:18:85",
+      "type": "knowledge",
+      "label": "续费与冷启动：第一个 100 人怎么来，第二年怎么留",
+      "book": "ai",
+      "chapter": 18,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.zsxq.com/fee_publicity.html",
+        "https://www.zsxq.com/apply-refund.html",
+        "https://docs.whop.com/fees",
+        "https://creator-support.discord.com/hc/en-us/articles/10031437307287-Server-Shop-For-Server-Owners-and-Admins"
+      ]
+    },
+    {
+      "id": "kn:ai:18:86",
+      "type": "knowledge",
+      "label": "风险与避坑：合规边界",
+      "book": "ai",
+      "chapter": 18,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.zsxq.com/fee_publicity.html",
+        "https://www.zsxq.com/apply-refund.html",
+        "https://docs.whop.com/fees",
+        "https://creator-support.discord.com/hc/en-us/articles/10031437307287-Server-Shop-For-Server-Owners-and-Admins"
+      ]
+    },
+    {
+      "id": "ch:ai:19",
+      "type": "chapter",
+      "label": "第 19 章 AI 电子书与专栏出版与知识付费",
+      "book": "ai",
+      "chapter": 19,
+      "part": "CHAPTER 19 · PART 4 · 知识付费与教育"
+    },
+    {
+      "id": "kn:ai:19:87",
+      "type": "knowledge",
+      "label": "玩法拆解：零基础如何出第一本书",
+      "book": "ai",
+      "chapter": 19,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:19:88",
+      "type": "knowledge",
+      "label": "亚马逊 KDP：版税、AI 披露与上架限额",
+      "book": "ai",
+      "chapter": 19,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://kdp.amazon.com/en_US/help/topic/G200672390",
+        "https://kdp.amazon.com/en_US/help/topic/G200644210",
+        "https://kdp.amazon.com/en_US/help/topic/G200634560"
+      ]
+    },
+    {
+      "id": "kn:ai:19:89",
+      "type": "knowledge",
+      "label": "知乎盐选与国内平台对比",
+      "book": "ai",
+      "chapter": 19,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://kdp.amazon.com/en_US/help/topic/G200672390",
+        "https://kdp.amazon.com/en_US/help/topic/G200644210",
+        "https://kdp.amazon.com/en_US/help/topic/G200634560",
+        "https://www.kdpcommunity.com/s/article/Update-on-KDP-Title-Creation-Limits"
+      ]
+    },
+    {
+      "id": "kn:ai:19:90",
+      "type": "knowledge",
+      "label": "真实收益参考：个案与冷水",
+      "book": "ai",
+      "chapter": 19,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://kdp.amazon.com/en_US/help/topic/G200672390",
+        "https://kdp.amazon.com/en_US/help/topic/G200644210",
+        "https://kdp.amazon.com/en_US/help/topic/G200634560",
+        "https://www.kdpcommunity.com/s/article/Update-on-KDP-Title-Creation-Limits"
+      ]
+    },
+    {
+      "id": "kn:ai:19:91",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 19,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://kdp.amazon.com/en_US/help/topic/G200672390",
+        "https://kdp.amazon.com/en_US/help/topic/G200644210",
+        "https://kdp.amazon.com/en_US/help/topic/G200634560",
+        "https://www.kdpcommunity.com/s/article/Update-on-KDP-Title-Creation-Limits"
+      ]
+    },
+    {
+      "id": "ch:ai:20",
+      "type": "chapter",
+      "label": "第 20 章 AI 工具导航站与联盟营销返佣与测评",
+      "book": "ai",
+      "chapter": 20,
+      "part": "CHAPTER 20 · PART 4 · 知识付费与教育"
+    },
+    {
+      "id": "kn:ai:20:92",
+      "type": "knowledge",
+      "label": "玩法全景：给 AI 工具开一家\"百货商店\"",
+      "book": "ai",
+      "chapter": 20,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:20:93",
+      "type": "knowledge",
+      "label": "返佣怎么拿：主流 AI 联盟计划横评",
+      "book": "ai",
+      "chapter": 20,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+        "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
+        "https://elevenlabs.io/affiliates",
+        "https://writesonic.com/affiliate"
+      ]
+    },
+    {
+      "id": "kn:ai:20:94",
+      "type": "knowledge",
+      "label": "AI 搜索冲击 SEO：导航站的生死变量",
+      "book": "ai",
+      "chapter": 20,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+        "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
+        "https://elevenlabs.io/affiliates",
+        "https://writesonic.com/affiliate"
+      ]
+    },
+    {
+      "id": "kn:ai:20:95",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 20,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+        "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
+        "https://elevenlabs.io/affiliates",
+        "https://writesonic.com/affiliate"
+      ]
+    },
+    {
+      "id": "ch:ai:21",
+      "type": "chapter",
+      "label": "第 21 章 算力与 GPU 出租收益实测与回本账",
+      "book": "ai",
+      "chapter": 21,
+      "part": "CHAPTER 21 · PART 5 · 前沿与资产"
+    },
+    {
+      "id": "kn:ai:21:96",
+      "type": "knowledge",
+      "label": "玩法与平台格局：谁在租你的显卡",
+      "book": "ai",
+      "chapter": 21,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:21:97",
+      "type": "knowledge",
+      "label": "收益实测：官方口径 vs 社区口径",
+      "book": "ai",
+      "chapter": 21,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://vast.ai/article/how-much-money-can-you-earn-renting-out-your-gpu-on-vast-ai",
+        "https://docs.vast.ai/host/payment",
+        "https://vast.ai/hosting",
+        "https://renderfoundation.com"
+      ]
+    },
+    {
+      "id": "kn:ai:21:98",
+      "type": "knowledge",
+      "label": "电费与回本账：最诚实的算术",
+      "book": "ai",
+      "chapter": 21,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://vast.ai/article/how-much-money-can-you-earn-renting-out-your-gpu-on-vast-ai",
+        "https://docs.vast.ai/host/payment",
+        "https://vast.ai/hosting",
+        "https://renderfoundation.com"
+      ]
+    },
+    {
+      "id": "kn:ai:21:99",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 21,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://vast.ai/article/how-much-money-can-you-earn-renting-out-your-gpu-on-vast-ai",
+        "https://docs.vast.ai/host/payment",
+        "https://vast.ai/hosting",
+        "https://renderfoundation.com"
+      ]
+    },
+    {
+      "id": "ch:ai:22",
+      "type": "chapter",
+      "label": "第 22 章 开源项目商业化Sponsor 与开源核心",
+      "book": "ai",
+      "chapter": 22,
+      "part": "CHAPTER 22 · PART 5 · 前沿与资产"
+    },
+    {
+      "id": "kn:ai:22:100",
+      "type": "knowledge",
+      "label": "四条变现路径：先看清地图再上路",
+      "book": "ai",
+      "chapter": 22,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:22:101",
+      "type": "knowledge",
+      "label": "Sponsor：第一笔钱的拿到法",
+      "book": "ai",
+      "chapter": 22,
+      "difficulty": "★★★"
+    },
+    {
+      "id": "kn:ai:22:102",
+      "type": "knowledge",
+      "label": "案例一 · ComfyUI：开源核心 + 云托管，做到 5 亿美元估值",
+      "book": "ai",
+      "chapter": 22,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://docs.github.com/en/sponsors/sponsoring-open-source-contributors/about-sponsorships-fees-and-taxes",
+        "https://ollama.com/blog/all-aboard-open-models",
+        "https://blog.comfy.org/p/comfyui-raises-30m-to-scale-open",
+        "https://blog.comfy.org/p/comfy-raises-17m-funding"
+      ]
+    },
+    {
+      "id": "kn:ai:22:103",
+      "type": "knowledge",
+      "label": "案例二 · Ollama：入口即资产",
+      "book": "ai",
+      "chapter": 22,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://docs.github.com/en/sponsors/sponsoring-open-source-contributors/about-sponsorships-fees-and-taxes",
+        "https://ollama.com/blog/all-aboard-open-models",
+        "https://blog.comfy.org/p/comfyui-raises-30m-to-scale-open",
+        "https://blog.comfy.org/p/comfy-raises-17m-funding"
+      ]
+    },
+    {
+      "id": "kn:ai:22:104",
+      "type": "knowledge",
+      "label": "上手五步：从零拿到第一笔赞助",
+      "book": "ai",
+      "chapter": 22,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://docs.github.com/en/sponsors/sponsoring-open-source-contributors/about-sponsorships-fees-and-taxes",
+        "https://ollama.com/blog/all-aboard-open-models",
+        "https://blog.comfy.org/p/comfyui-raises-30m-to-scale-open",
+        "https://blog.comfy.org/p/comfy-raises-17m-funding"
+      ]
+    },
+    {
+      "id": "kn:ai:22:105",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 22,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://docs.github.com/en/sponsors/sponsoring-open-source-contributors/about-sponsorships-fees-and-taxes",
+        "https://ollama.com/blog/all-aboard-open-models",
+        "https://blog.comfy.org/p/comfyui-raises-30m-to-scale-open",
+        "https://blog.comfy.org/p/comfy-raises-17m-funding"
+      ]
+    },
+    {
+      "id": "ch:ai:23",
+      "type": "chapter",
+      "label": "第 23 章 AI + Crypto 交叉Agent 经济与 x402",
+      "book": "ai",
+      "chapter": 23,
+      "part": "CHAPTER 23 · PART 5 · 前沿与资产"
+    },
+    {
+      "id": "kn:ai:23:106",
+      "type": "knowledge",
+      "label": "x402：让 AI Agent 自己付钱的协议",
+      "book": "ai",
+      "chapter": 23,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:23:107",
+      "type": "knowledge",
+      "label": "Agent 支付\"标准大战\"：四条路线一张表",
+      "book": "ai",
+      "chapter": 23,
+      "difficulty": "★"
+    },
+    {
+      "id": "kn:ai:23:108",
+      "type": "knowledge",
+      "label": "开发者参与路径：三步把你的 API 卖给 Agent",
+      "book": "ai",
+      "chapter": 23,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.x402.org",
+        "https://docs.x402.org/",
+        "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol",
+        "https://github.com/google-a2a/a2a-x402"
+      ]
+    },
+    {
+      "id": "kn:ai:23:109",
+      "type": "knowledge",
+      "label": "去中心化算力与数据：出租 GPU 是真生意，但是小生意",
+      "book": "ai",
+      "chapter": 23,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://www.x402.org",
+        "https://docs.x402.org/",
+        "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol",
+        "https://github.com/google-a2a/a2a-x402"
+      ]
+    },
+    {
+      "id": "kn:ai:23:110",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 23,
+      "difficulty": "★★★★★",
+      "sourceUrls": [
+        "https://www.x402.org",
+        "https://docs.x402.org/",
+        "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol",
+        "https://github.com/google-a2a/a2a-x402"
+      ]
+    },
+    {
+      "id": "ch:ai:24",
+      "type": "chapter",
+      "label": "第 24 章 AI 素材与游戏资产素材库 · 资产生成",
+      "book": "ai",
+      "chapter": 24,
+      "part": "CHAPTER 24 · PART 5 · 前沿与资产"
+    },
+    {
+      "id": "kn:ai:24:111",
+      "type": "knowledge",
+      "label": "玩法逻辑：先搞清“图库生意”再按快门",
+      "book": "ai",
+      "chapter": 24,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:24:112",
+      "type": "knowledge",
+      "label": "平台红线地图：谁能传、谁全禁",
+      "book": "ai",
+      "chapter": 24
+    },
+    {
+      "id": "kn:ai:24:113",
+      "type": "knowledge",
+      "label": "游戏资产专项：贴图 / 3D / 音效",
+      "book": "ai",
+      "chapter": 24,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://helpx.adobe.com/stock/contributor/help/generative-ai-content.html",
+        "https://submit.shutterstock.com/help/en/articles/10594622-content-policy-updates-ai-generated-content",
+        "https://assetstore.unity.com/publishing/submission-guidelines",
+        "https://itch.io/t/4309690/generative-ai-disclosure-tagging"
+      ]
+    },
+    {
+      "id": "kn:ai:24:114",
+      "type": "knowledge",
+      "label": "收益现实与市场饱和度：把丑话说在前面",
+      "book": "ai",
+      "chapter": 24,
+      "sourceUrls": [
+        "https://helpx.adobe.com/stock/contributor/help/generative-ai-content.html",
+        "https://submit.shutterstock.com/help/en/articles/10594622-content-policy-updates-ai-generated-content",
+        "https://assetstore.unity.com/publishing/submission-guidelines",
+        "https://itch.io/t/4309690/generative-ai-disclosure-tagging"
+      ]
+    },
+    {
+      "id": "kn:ai:24:115",
+      "type": "knowledge",
+      "label": "风险与避坑",
+      "book": "ai",
+      "chapter": 24,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://helpx.adobe.com/stock/contributor/help/generative-ai-content.html",
+        "https://submit.shutterstock.com/help/en/articles/10594622-content-policy-updates-ai-generated-content",
+        "https://assetstore.unity.com/publishing/submission-guidelines",
+        "https://itch.io/t/4309690/generative-ai-disclosure-tagging"
+      ]
+    },
+    {
+      "id": "ch:ai:25",
+      "type": "chapter",
+      "label": "第 25 章 AI 割韭菜骗局识别天价课程与代运营陷阱",
+      "book": "ai",
+      "chapter": 25,
+      "part": "CHAPTER 25 · PART 6 · 底线与决策"
+    },
+    {
+      "id": "kn:ai:25:116",
+      "type": "knowledge",
+      "label": "9.9 元引流模型：钱不是从课程里赚的，是从下一级赚的",
+      "book": "ai",
+      "chapter": 25,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:25:117",
+      "type": "knowledge",
+      "label": "天价训练营话术拆解：六句话术 vs 六个事实",
+      "book": "ai",
+      "chapter": 25,
+      "difficulty": "★★★★★"
+    },
+    {
+      "id": "kn:ai:25:118",
+      "type": "knowledge",
+      "label": "AI 代运营与无人直播：\"躺赚\"的另一头是你",
+      "book": "ai",
+      "chapter": 25,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://www.cftc.gov/PressRoom/PressReleases/8854-24",
+        "https://edu.cctv.com/2024/03/04/ARTI55DOzDDp4Egou6PQDQNm240304.shtml",
+        "https://finance.sina.com.cn/tech/roll/2025-04-03/doc-inerwmtt1607889.shtml",
+        "http://www.news.cn/fortune/20240619/7725c9e4595440bb8dc253ed1cb0d29b/c.html"
+      ]
+    },
+    {
+      "id": "kn:ai:25:119",
+      "type": "knowledge",
+      "label": "AI 量化交易机器人：最贵的一课是你的本金",
+      "book": "ai",
+      "chapter": 25,
+      "difficulty": "★★★★★",
+      "sourceUrls": [
+        "https://www.cftc.gov/PressRoom/PressReleases/8854-24",
+        "https://edu.cctv.com/2024/03/04/ARTI55DOzDDp4Egou6PQDQNm240304.shtml",
+        "https://finance.sina.com.cn/tech/roll/2025-04-03/doc-inerwmtt1607889.shtml",
+        "http://www.news.cn/fortune/20240619/7725c9e4595440bb8dc253ed1cb0d29b/c.html"
+      ]
+    },
+    {
+      "id": "kn:ai:25:120",
+      "type": "knowledge",
+      "label": "风险与避坑：识别三问 + 维权五步",
+      "book": "ai",
+      "chapter": 25,
+      "difficulty": "★",
+      "sourceUrls": [
+        "https://www.cftc.gov/PressRoom/PressReleases/8854-24",
+        "https://edu.cctv.com/2024/03/04/ARTI55DOzDDp4Egou6PQDQNm240304.shtml",
+        "https://finance.sina.com.cn/tech/roll/2025-04-03/doc-inerwmtt1607889.shtml",
+        "http://www.news.cn/fortune/20240619/7725c9e4595440bb8dc253ed1cb0d29b/c.html"
+      ]
+    },
+    {
+      "id": "ch:ai:26",
+      "type": "chapter",
+      "label": "第 26 章 平台规则与合规AIGC 标识与封号红线",
+      "book": "ai",
+      "chapter": 26,
+      "part": "CHAPTER 26 · PART 6 · 底线与决策"
+    },
+    {
+      "id": "kn:ai:26:121",
+      "type": "knowledge",
+      "label": "先懂法：《人工智能生成合成内容标识办法》的三条硬杠杠",
+      "book": "ai",
+      "chapter": 26,
+      "difficulty": "★"
+    },
+    {
+      "id": "kn:ai:26:122",
+      "type": "knowledge",
+      "label": "四大平台怎么执行：一张表看懂打标方式与后果",
+      "book": "ai",
+      "chapter": 26,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654685899683.htm",
+        "https://www.cac.gov.cn/2025-03/14/c_1743654685896173.htm",
+        "https://www.cac.gov.cn/2025-09/05/c_1758792061408012.htm"
+      ]
+    },
+    {
+      "id": "kn:ai:26:123",
+      "type": "knowledge",
+      "label": "封号红线：监管和平台都在真动手",
+      "book": "ai",
+      "chapter": 26,
+      "difficulty": "★★★★★",
+      "sourceUrls": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654685899683.htm",
+        "https://www.cac.gov.cn/2025-03/14/c_1743654685896173.htm",
+        "https://www.cac.gov.cn/2025-09/05/c_1758792061408012.htm",
+        "https://std.samr.gov.cn/dcpspTools/gbPlan/download?path=%2Fzxd%2F2024002646%2F20_%E6%A0%87%E5%87%86%E8%B5%B7%E8%8D%89%2F20_WD_2024002646_%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%94%9F%E6%88%90%E5%90%88%E6%88%90%E5%86%85%E5%AE%B9%E6%A0%87%E8%AF%86%E6%96%B9.pdf"
+      ]
+    },
+    {
+      "id": "kn:ai:26:124",
+      "type": "knowledge",
+      "label": "风险与避坑：发布前 60 秒自查清单",
+      "book": "ai",
+      "chapter": 26,
+      "difficulty": "★",
+      "sourceUrls": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654685899683.htm",
+        "https://www.cac.gov.cn/2025-03/14/c_1743654685896173.htm",
+        "https://www.cac.gov.cn/2025-09/05/c_1758792061408012.htm",
+        "https://std.samr.gov.cn/dcpspTools/gbPlan/download?path=%2Fzxd%2F2024002646%2F20_%E6%A0%87%E5%87%86%E8%B5%B7%E8%8D%89%2F20_WD_2024002646_%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%94%9F%E6%88%90%E5%90%88%E6%88%90%E5%86%85%E5%AE%B9%E6%A0%87%E8%AF%86%E6%96%B9.pdf"
+      ]
+    },
+    {
+      "id": "ch:ai:27",
+      "type": "chapter",
+      "label": "第 27 章 版权与法律风险生成物归属与侵权判例",
+      "book": "ai",
+      "chapter": 27,
+      "part": "CHAPTER 27 · PART 6 · 底线与决策"
+    },
+    {
+      "id": "kn:ai:27:125",
+      "type": "knowledge",
+      "label": "生成物版权归谁？中美判例给出不同答案",
+      "book": "ai",
+      "chapter": 27,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:27:126",
+      "type": "knowledge",
+      "label": "训练数据大战：巨头打架，小散创客也躲不开余震",
+      "book": "ai",
+      "chapter": 27,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.copyright.gov/ai/",
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://helpx.adobe.com/stock/contributor/help/generative-ai-content.html",
+        "https://zh.wikisource.org/wiki/北京互联网法院（2023）京0491民初11279号民事判决书"
+      ]
+    },
+    {
+      "id": "kn:ai:27:127",
+      "type": "knowledge",
+      "label": "商用素材风险清单：卖图、接单、开网店前必查",
+      "book": "ai",
+      "chapter": 27,
+      "difficulty": "★★★★",
+      "sourceUrls": [
+        "https://www.copyright.gov/ai/",
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://helpx.adobe.com/stock/contributor/help/generative-ai-content.html",
+        "https://zh.wikisource.org/wiki/北京互联网法院（2023）京0491民初11279号民事判决书"
+      ]
+    },
+    {
+      "id": "kn:ai:27:128",
+      "type": "knowledge",
+      "label": "风险与避坑：合规五件事",
+      "book": "ai",
+      "chapter": 27,
+      "difficulty": "★★",
+      "sourceUrls": [
+        "https://www.copyright.gov/ai/",
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://helpx.adobe.com/stock/contributor/help/generative-ai-content.html",
+        "https://zh.wikisource.org/wiki/北京互联网法院（2023）京0491民初11279号民事判决书"
+      ]
+    },
+    {
+      "id": "ch:ai:28",
+      "type": "chapter",
+      "label": "第 28 章 怎么选与 90 天行动计划按技能/资金/时间匹配",
+      "book": "ai",
+      "chapter": 28,
+      "part": "CHAPTER 28 · PART 6 · 底线与决策"
+    },
+    {
+      "id": "kn:ai:28:129",
+      "type": "knowledge",
+      "label": "先对号入座：六类人的路径匹配表",
+      "book": "ai",
+      "chapter": 28,
+      "difficulty": "★★"
+    },
+    {
+      "id": "kn:ai:28:130",
+      "type": "knowledge",
+      "label": "90 天行动计划：逐周拆解",
+      "book": "ai",
+      "chapter": 28,
+      "difficulty": "★★★",
+      "sourceUrls": [
+        "https://www.upwork.com/research/research-future-workforce-index-2026",
+        "https://www.bankrate.com/loans/small-business/side-hustles-survey/",
+        "https://stealwhatworks.com/blogs/news/how-many-days-to-10k-mrr"
+      ]
+    },
+    {
+      "id": "kn:ai:28:131",
+      "type": "knowledge",
+      "label": "收入预期管理：先看分布，再看故事",
+      "book": "ai",
+      "chapter": 28,
+      "difficulty": "★",
+      "sourceUrls": [
+        "https://www.upwork.com/research/research-future-workforce-index-2026",
+        "https://www.bankrate.com/loans/small-business/side-hustles-survey/",
+        "https://stealwhatworks.com/blogs/news/how-many-days-to-10k-mrr",
+        "https://zhuanlan.zhihu.com/p/2021272124069802437"
+      ]
+    },
+    {
+      "id": "kn:ai:28:132",
+      "type": "knowledge",
+      "label": "风险与避坑：天价培训是普通人损失最集中的地方",
+      "book": "ai",
+      "chapter": 28,
+      "difficulty": "★★★★★",
+      "sourceUrls": [
+        "https://www.upwork.com/research/research-future-workforce-index-2026",
+        "https://www.bankrate.com/loans/small-business/side-hustles-survey/",
+        "https://stealwhatworks.com/blogs/news/how-many-days-to-10k-mrr",
+        "https://zhuanlan.zhihu.com/p/2021272124069802437"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "source": "book:ai",
+      "target": "ch:ai:1",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:1",
+      "target": "kn:ai:1:1",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:1",
+      "target": "kn:ai:1:2",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:1",
+      "target": "kn:ai:1:3",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:1",
+      "target": "kn:ai:1:4",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:2",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:2",
+      "target": "kn:ai:2:5",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:2",
+      "target": "kn:ai:2:6",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:2",
+      "target": "kn:ai:2:7",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:2",
+      "target": "kn:ai:2:8",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:3",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:3",
+      "target": "kn:ai:3:9",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:3",
+      "target": "kn:ai:3:10",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:3",
+      "target": "kn:ai:3:11",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:3",
+      "target": "kn:ai:3:12",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:3",
+      "target": "kn:ai:3:13",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:4",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:4",
+      "target": "kn:ai:4:14",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:4",
+      "target": "kn:ai:4:15",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:4",
+      "target": "kn:ai:4:16",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:4",
+      "target": "kn:ai:4:17",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:4",
+      "target": "kn:ai:4:18",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:5",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:5",
+      "target": "kn:ai:5:19",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:5",
+      "target": "kn:ai:5:20",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:5",
+      "target": "kn:ai:5:21",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:5",
+      "target": "kn:ai:5:22",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:5",
+      "target": "kn:ai:5:23",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:5",
+      "target": "kn:ai:5:24",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:6",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:6",
+      "target": "kn:ai:6:25",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:6",
+      "target": "kn:ai:6:26",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:6",
+      "target": "kn:ai:6:27",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:6",
+      "target": "kn:ai:6:28",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:7",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:7",
+      "target": "kn:ai:7:29",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:7",
+      "target": "kn:ai:7:30",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:7",
+      "target": "kn:ai:7:31",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:7",
+      "target": "kn:ai:7:32",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:7",
+      "target": "kn:ai:7:33",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:8",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:8",
+      "target": "kn:ai:8:34",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:8",
+      "target": "kn:ai:8:35",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:8",
+      "target": "kn:ai:8:36",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:8",
+      "target": "kn:ai:8:37",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:9",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:9",
+      "target": "kn:ai:9:38",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:9",
+      "target": "kn:ai:9:39",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:9",
+      "target": "kn:ai:9:40",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:9",
+      "target": "kn:ai:9:41",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:9",
+      "target": "kn:ai:9:42",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:10",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:10",
+      "target": "kn:ai:10:43",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:10",
+      "target": "kn:ai:10:44",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:10",
+      "target": "kn:ai:10:45",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:10",
+      "target": "kn:ai:10:46",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:10",
+      "target": "kn:ai:10:47",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:10",
+      "target": "kn:ai:10:48",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:11",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:11",
+      "target": "kn:ai:11:49",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:11",
+      "target": "kn:ai:11:50",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:11",
+      "target": "kn:ai:11:51",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:11",
+      "target": "kn:ai:11:52",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:11",
+      "target": "kn:ai:11:53",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:12",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:12",
+      "target": "kn:ai:12:54",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:12",
+      "target": "kn:ai:12:55",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:12",
+      "target": "kn:ai:12:56",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:12",
+      "target": "kn:ai:12:57",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:12",
+      "target": "kn:ai:12:58",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:13",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:13",
+      "target": "kn:ai:13:59",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:13",
+      "target": "kn:ai:13:60",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:13",
+      "target": "kn:ai:13:61",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:13",
+      "target": "kn:ai:13:62",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:14",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:14",
+      "target": "kn:ai:14:63",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:14",
+      "target": "kn:ai:14:64",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:14",
+      "target": "kn:ai:14:65",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:14",
+      "target": "kn:ai:14:66",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:14",
+      "target": "kn:ai:14:67",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:15",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:15",
+      "target": "kn:ai:15:68",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:15",
+      "target": "kn:ai:15:69",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:15",
+      "target": "kn:ai:15:70",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:15",
+      "target": "kn:ai:15:71",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:15",
+      "target": "kn:ai:15:72",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:15",
+      "target": "kn:ai:15:73",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:16",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:16",
+      "target": "kn:ai:16:74",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:16",
+      "target": "kn:ai:16:75",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:16",
+      "target": "kn:ai:16:76",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:16",
+      "target": "kn:ai:16:77",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:16",
+      "target": "kn:ai:16:78",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:17",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:17",
+      "target": "kn:ai:17:79",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:17",
+      "target": "kn:ai:17:80",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:17",
+      "target": "kn:ai:17:81",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:17",
+      "target": "kn:ai:17:82",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:18",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:18",
+      "target": "kn:ai:18:83",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:18",
+      "target": "kn:ai:18:84",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:18",
+      "target": "kn:ai:18:85",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:18",
+      "target": "kn:ai:18:86",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:19",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:19",
+      "target": "kn:ai:19:87",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:19",
+      "target": "kn:ai:19:88",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:19",
+      "target": "kn:ai:19:89",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:19",
+      "target": "kn:ai:19:90",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:19",
+      "target": "kn:ai:19:91",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:20",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:20",
+      "target": "kn:ai:20:92",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:20",
+      "target": "kn:ai:20:93",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:20",
+      "target": "kn:ai:20:94",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:20",
+      "target": "kn:ai:20:95",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:21",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:21",
+      "target": "kn:ai:21:96",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:21",
+      "target": "kn:ai:21:97",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:21",
+      "target": "kn:ai:21:98",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:21",
+      "target": "kn:ai:21:99",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:22",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:22",
+      "target": "kn:ai:22:100",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:22",
+      "target": "kn:ai:22:101",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:22",
+      "target": "kn:ai:22:102",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:22",
+      "target": "kn:ai:22:103",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:22",
+      "target": "kn:ai:22:104",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:22",
+      "target": "kn:ai:22:105",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:23",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:23",
+      "target": "kn:ai:23:106",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:23",
+      "target": "kn:ai:23:107",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:23",
+      "target": "kn:ai:23:108",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:23",
+      "target": "kn:ai:23:109",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:23",
+      "target": "kn:ai:23:110",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:24",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:24",
+      "target": "kn:ai:24:111",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:24",
+      "target": "kn:ai:24:112",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:24",
+      "target": "kn:ai:24:113",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:24",
+      "target": "kn:ai:24:114",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:24",
+      "target": "kn:ai:24:115",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:25",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:25",
+      "target": "kn:ai:25:116",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:25",
+      "target": "kn:ai:25:117",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:25",
+      "target": "kn:ai:25:118",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:25",
+      "target": "kn:ai:25:119",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:25",
+      "target": "kn:ai:25:120",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:26",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:26",
+      "target": "kn:ai:26:121",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:26",
+      "target": "kn:ai:26:122",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:26",
+      "target": "kn:ai:26:123",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:26",
+      "target": "kn:ai:26:124",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:27",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:27",
+      "target": "kn:ai:27:125",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:27",
+      "target": "kn:ai:27:126",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:27",
+      "target": "kn:ai:27:127",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:27",
+      "target": "kn:ai:27:128",
+      "relation": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:28",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:28",
+      "target": "kn:ai:28:129",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:28",
+      "target": "kn:ai:28:130",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:28",
+      "target": "kn:ai:28:131",
+      "relation": "contains"
+    },
+    {
+      "source": "ch:ai:28",
+      "target": "kn:ai:28:132",
+      "relation": "contains"
+    }
+  ],
+  "heuristicNote": "确定性骨架：book/chapter/knowledge 三层。概念实体与跨章关系由 LLM 层（ZCode 工作流）合并进 data/graph/<key>.json"
+}
