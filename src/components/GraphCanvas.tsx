@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import * as d3 from 'd3';
 
 export interface GNode { id: string; type: string; label: string; summary?: string; book?: string; chapter?: number; difficulty?: string; audience?: string; sourceUrls?: string[]; x?: number; y?: number; }
-export interface GLink { source: string; target: string; relation: string }
+export interface GLink { source: string | GNode; target: string | GNode; relation: string }
 
 export const TYPE_COLOR: Record<string, string> = {
   book: '#5a67c2', chapter: '#7d76cf', knowledge: '#9aa1ae',
